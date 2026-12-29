@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 310" preserveAspectRatio="none">
+<defs>
+<path id="c" d="M-6 0v-51Q-25-52-25-69v-23a4 4 0 0 1 8 0v21q0 10 11 10v-62a6 6 0 0 1 12 0v45q13 0 13-13v-17a4 4 0 0 1 8 0v20q0 20-21 21V0Z"/>
+<filter id="paper"><feTurbulence baseFrequency=".44" numOctaves="3" stitchTiles="stitch"/></filter>
+<clipPath id="land"><path d="M0 60L36 69 42 102 49 107 54 139 105 193 233 227 383 252 517 248 700 203 726 175 735 174 743 117 754 115 758 92 789 95 794 135 802 137 817 165 937 179 1300 167 1389 120 1420 80 1427 35 1434 34 1439 68 1446 71 1452 14 1481 12 1486 20 1501 21 1507 82 1516 85 1521 102 1563 149 1600 150V310H0Z"/></clipPath>
+</defs>
+<g clip-path="url(#land)">
+<path fill="#f7cfad" d="M0 0h1600v310H0z"/>
+<path fill="#f1bd98" d="M0 76l22 6 5 53 48 53L0 178M743 117l9 22 3 39-62 45M1452 14l20 13-7 65-50 71-92 14 103-91M1485 16l6 75 40 52-34-57"/>
+<path fill="#efab80" d="M0 148l152 76 200 38 254-14 255-79 457 43 145-60 137-40v200H0"/>
+<path fill="#df875f" d="M0 191l152 39 80 29 211 10 159-16 166-37 95 4 362 33 177-39 98-42 100-9v150H0"/>
+<path fill="#bb6044" d="M0 216l115 35 240 41 285-16 150-25 109 16 360-14 219-13 122-37v107H0"/>
+<path filter="url(#paper)" opacity=".24" d="M0 0h1600v310H0z"/>
+</g>
+<g fill="#b35a40"><use href="#c" transform="translate(72 245) scale(.76)"/><use href="#c" transform="translate(110 255) scale(.35)"/><use href="#c" transform="translate(1510 245) scale(1.08)"/><use href="#c" transform="translate(1452 254) scale(.48)"/></g>
+</svg>
